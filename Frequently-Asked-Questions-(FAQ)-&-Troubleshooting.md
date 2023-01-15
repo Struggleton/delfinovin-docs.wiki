@@ -1,4 +1,4 @@
-<img align="right" width="600" src="https://user-images.githubusercontent.com/17230330/212572054-d7bc91db-8fa8-497d-9860-df6ab586126a.png">
+<img align="right" width="500" src="https://user-images.githubusercontent.com/17230330/212572054-d7bc91db-8fa8-497d-9860-df6ab586126a.png">
 
 ## What is Delfinovin? Why should I use it?
 **Delfinovin is an application written to allow for the use of Gamecube controllers on the Windows platform.** It creates virtual Xbox controllers to be used in most, if not all modern games and is written with compatibility in mind, supporting **most if not all standard Gamecube adapters**. Delfinovin is **extremely low latency** and **provides a number of settings** to adjust and modify the user experience. It also has features such as **input remapping**, a fighting game-esque **input display** and **input recording/playback** features to record, save and playback input sequences.
