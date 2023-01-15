@@ -24,3 +24,6 @@ Jittery sticks are caused by small microscopic movements on the control sticks. 
 
 ## Why is this application named Delfinovin?
 In Super Mario Sunshine, a game on the Gamecube, the main locale the game takes place on is an island called Isle Delfino. Delfino is the french word for "Dolphin," which is the code name for the Gamecube. "Vin" in Dutch is the word for 'fin,' which is what dolphins use to control their movements in the water, just like how this application can be used to control Gamecube controllers on PC. Dolphin-fin!
+
+## I like what you're doing here/I'd like to use this in my event/How can I support this project?
+Thanks! Check out the contributing page of this Wiki for more info on how you can contribute!
