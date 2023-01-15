@@ -21,3 +21,6 @@ Since Gamecube controllers use a different stick cutout compared to modern contr
 
 Jittery sticks are caused by small microscopic movements on the control sticks. Because the hardware can pick up these micro movements, they can cause issues with characters moving around, **even when the stick is supposed to be in a neutral position.**
 * You can fix this by going into the controller settings and **applying a larger Left/Right stick deadzone value.** A deadzone for controllers is a area in the center of the stick where no input will be received. By increasing this value, Delfinovin will ignore those micro-movements in the center of the stick and only accept values that go outside of the deadzone.
+
+## Why is this application named Delfinovin?
+In Super Mario Sunshine, a game on the Gamecube, the main locale the game takes place on is an island called Isle Delfino. Delfino is the french word for "Dolphin," which is the code name for the Gamecube. "Vin" in Dutch is the word for 'fin,' which is what dolphins use to control their movements in the water, just like how this application can be used to control Gamecube controllers on PC. Dolphin-fin!
