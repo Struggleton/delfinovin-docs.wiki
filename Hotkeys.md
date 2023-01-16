@@ -1,6 +1,6 @@
 <img align="right" src="https://user-images.githubusercontent.com/17230330/212594456-9c75f9b2-03e1-4cb7-ad6d-6145515fc4c1.png">
 
-Users can set hotkeys in Delfinovin to perform various actions, such as calibrating their control sticks and starting/stopping/playing input recordings. These hotkey settings can be set with in the Application Settings, by navigating to "Settings" in the navigation bar, and clicking the Hotkey button in the bottom right of the window.
+Users can set hotkeys in Delfinovin to perform various actions, such as _calibrating their control sticks_ and _starting/stopping/playing input recordings._ These hotkey settings can be set with in the Application Settings, by navigating to **"Settings"** in the navigation bar, and clicking the Hotkey button in the bottom right of the window.
 
 There are 5 current action that a hotkey can be applied to currently:
 * **Start Calibration** - Start calibrating the controller the hotkey is pressed on.
