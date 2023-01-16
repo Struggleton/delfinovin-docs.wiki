@@ -1,7 +1,7 @@
 <img align="right" width="600" src="https://user-images.githubusercontent.com/17230330/212600782-ad5a14d9-a2ef-49f0-8941-708695ee870e.png">
 A new feature Delfinovin has now is recording and playing back inputs sequences. Button sequences can be recorded and played back through the "Playback Recording" tab from the navigation bar. 
 
-A recording session can be be started either by clicking on the recording button in the Playback tab OR pressing the hotkey combination assigned to starting a recording. For more information on hotkeys, check out the page on hotkey assignment. 
+A recording session can be be started either by clicking on the recording button in the Playback tab OR pressing the hotkey combination assigned to starting a recording. For more information on hotkeys, [check out the page on hotkey assignment.](https://github.com/Struggleton/delfinovin-docs/wiki/Hotkeys)
 
 * Note that while recording, other input recordings can not be played and vice versa (recordings can not be started while an input recording is playing.) **You must stop the input recording before being able to play a recording.**
 
