@@ -35,4 +35,4 @@ Finally, we need to install ViGEmBus. ViGEm is a library Delfinovin uses to crea
     * ViGEmBus might ask you to restart your PC to finalize the installation. If it does, restart your computer and come back to the guide.
 
 # After the Steps
-Delfinovin should now work to read your controllers and create Xbox controllers you can use in game. You should also be able utilize Delfinovin's various features, such as input recording, button remapping, mappable hotkeys and input display now as well. Check out the other pages on this wiki for information on those features. If it doesn't check out the FAQ & Troubleshooting page for more information you can use to try and fix it. C
+Delfinovin should now work to read your controllers and create Xbox controllers you can use in game. You should also be able utilize Delfinovin's various features, such as input recording, button remapping, mappable hotkeys and input display now as well. Check out the other pages on this wiki for information on those features. If it doesn't check out the FAQ & Troubleshooting page for more information you can use to try and fix it.
