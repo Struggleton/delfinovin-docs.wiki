@@ -4,7 +4,7 @@
 **Delfinovin is an application written to allow for the use of Gamecube controllers on the Windows platform.** It creates virtual Xbox controllers to be used in most, if not all modern games and is written with compatibility in mind, supporting **most if not all standard Gamecube adapters**. Delfinovin is **extremely low latency** and **provides a number of settings** to adjust and modify the user experience. It also has features such as **input remapping**, a fighting game-esque **input display** and **input recording/playback** features to record, save and playback input sequences.
 
 ## My controller isn't showing up in Delfinovin! Why?
-If you've followed the setup guide, there are a couple of reasons why your controller might not be showing up in Delfinovin.
+If you've followed [the setup guide](https://github.com/Struggleton/delfinovin-docs/wiki/Setup-Guide), there are a couple of reasons why your controller might not be showing up in Delfinovin.
 
 ### The Gamecube Adapter/Controller is being used by another application.
 * In order to read controller inputs from the adapter, Delfinovin takes exclusive control over the device. Similar applications such as Dolphin, Yuzu and other Gamecube controller remappers may be open and using the device. **Try closing them first and reopening Delfinovin.**
