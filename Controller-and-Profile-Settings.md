@@ -1,9 +1,9 @@
 <img align="right" width="500" src="https://user-images.githubusercontent.com/17230330/212576913-ecb612b6-cec3-40f0-b4a9-7b83b7a05a55.png">
 
 ## Controller Settings
-Delfinovin has a number of controller settings that can be adjusted to fit your experience. Navigate to the controller settings by plugging in a controller, clicking on one of the buttons at the bottom of the application, and selecting "Edit Controller Settings."
+Delfinovin has a number of controller settings that can be adjusted to fit your experience. Navigate to the controller settings by plugging in a controller, clicking on one of the buttons at the bottom of the application, and selecting **"Edit Controller Settings."**
 
-The settings range from adjusting stick deadzones to enabling/disabling rumble. If you'd like to learn about remapping buttons, go to the page on the wiki explaining how to do so.
+The settings range from adjusting stick deadzones to enabling/disabling rumble. If you'd like to learn about [remapping buttons, go to the page on the wiki explaining how to do so.](https://github.com/Struggleton/delfinovin-docs/wiki/Button-Remapping)
 
 A list of settings and their explanations can be found below:
 * **Trigger Deadzone** - This setting adjusts how much of the trigger will count as not pressing it. Higher values mean it takes a larger press for the trigger to register as an analog press.
@@ -29,4 +29,3 @@ When changing settings, create a setting by clicking on **"Save Profile" and giv
 Favorite profiles by **clicking on the star icon next to an profile. Favoriting profiles make them show up at the top of the list and make them undeletable by Delfinovin until they're unfavorited.** 
 
 Profiles can be set to load on a controller automatically when Delfinovin opens by assigning one to a controller in the Application settings. Navigate to the application settings by clicking **"Settings" in the navigation bar, and assigning a profile from the drop down to a controller.**
-
