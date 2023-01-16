@@ -17,6 +17,14 @@ Firstly, let's setup WinUSB. WinUSB is a driver that allows applications to comm
 
 5. It should come up with a dialog notifying you that it's finished installing after it completes. After getting this, you can close out of Zadig and move on to the next step.
 
+### Installing the .NET Core Framework
+Next, we need to install the .NET 7 Framework. This is different from the .NET Framework included with Windows. For more information why this is required, check the [FAQ and Troubleshooting page](https://github.com/Struggleton/delfinovin-docs/wiki/Frequently-Asked-Questions-(FAQ)-&-Troubleshooting) in this wiki.
+
+1. Download the [.NET 7 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0) from the download page, downloading either the x86 or x64 based on what your computer is running.
+    * You can also open Delfinovin and it will prompt you if you'd like it to download the installer for you.
+2. Run the installer and follow the instructions to install .NET 7.
+
+<img align="right" width="600" src="https://user-images.githubusercontent.com/17230330/212576301-0c91b54e-f82f-46c7-a2f4-c374186ffbfd.png">
 
 ### Installing ViGEmBus
 Finally, we need to install ViGEmBus. ViGEm is a library Delfinovin uses to create virtual Xbox controllers that can be used in games.
@@ -26,5 +34,5 @@ Finally, we need to install ViGEmBus. ViGEm is a library Delfinovin uses to crea
 2. Run the installer and follow the instructions to install ViGEmBus.
     * ViGEmBus might ask you to restart your PC to finalize the installation. If it does, restart your computer and come back to the guide.
 
-
-
+# After the Steps
+Delfinovin should now work to read your controllers and create Xbox controllers you can use in game. You should also be able utilize Delfinovin's various features, such as input recording, button remapping, mappable hotkeys and input display now as well. Check out the other pages on this wiki for information on those features. If it doesn't check out the FAQ & Troubleshooting page for more information you can use to try and fix it. C
