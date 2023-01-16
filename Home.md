@@ -1,5 +1,7 @@
+<img align="right" src="https://user-images.githubusercontent.com/17230330/212607438-9d17a49d-3e68-4c86-aab0-eda4932612fc.png">
+
 ##  Introduction
-Welcome to Delfinovin - an XInput wrapper for Gamecube adapters and controllers!
+Welcome to Delfinovin - [an XInput wrapper for Gamecube adapters and controllers!](https://github.com/Struggleton/Delfinovin)
 
 **Delfinovin is not written by, distributed or associated with Nintendo in any way, shape or form. Do not contact Nintendo for support as they will not be able to assist you with any questions or issues related to Delfinovin.**
 
