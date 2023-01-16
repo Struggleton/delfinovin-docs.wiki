@@ -1,4 +1,4 @@
-<img align="right" src="https://user-images.githubusercontent.com/17230330/212595464-bb949e6c-3e07-4bde-bac1-2de47cdcdc47.png">
+<img align="right" width="400" src="https://user-images.githubusercontent.com/17230330/212595464-bb949e6c-3e07-4bde-bac1-2de47cdcdc47.png">
 
 By default, Delfinovin maps the Gamecube controller buttons to the corresponding Xbox controller buttons. **However, in some games and applications, this may lead to incorrect buttons being pressed.** Delfinovin has support for remapping buttons and creating button combinations to _activate buttons that the Gamecube controller does not have._
 
