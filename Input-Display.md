@@ -1,4 +1,4 @@
-<img align="right" width="600" src="https://user-images.githubusercontent.com/17230330/212604256-0fec1df8-b3e2-4641-8950-2576fd3e92d4.png">
+<img align="right" width="500" src="https://user-images.githubusercontent.com/17230330/212604256-0fec1df8-b3e2-4641-8950-2576fd3e92d4.png">
 
 
 Delfinovin has a fighting game-esque input display that can be enabled to view inputs as they are pressed. The window can also enable a greenscreen for easy Chroma-keying and use in applications such as OBS.
