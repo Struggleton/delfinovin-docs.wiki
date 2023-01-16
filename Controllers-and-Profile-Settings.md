@@ -22,7 +22,7 @@ After setting the controller settings, **make sure to click on "Apply Settings" 
 ## Controller Profiles
 Delfinovin has a profile system that allows for the saving and loading of controller settings. These controller profiles can be created from the controller setting page, and applied from the "Profiles" tab from the navigation bar.
 
-When changing settings, create a setting by clicking on **"Save Profile" and giving the profile a name.** After creating a profile, it can be applied afterwards through the Profiles tab by selecting a profile from the list of profiles, clicking on "Select Profile" and choosing a controller to apply it to. 
+When changing settings, create a setting by clicking on **"Save Profile" and giving the profile a name.** After creating a profile, it can be applied afterwards through the Profiles tab by selecting clicking on a controller button to select the port, and then a profile from the list of profiles, clicking on "Select Profile" and choosing a controller to apply it to. 
 
 <img align="right" width="500" src="https://user-images.githubusercontent.com/17230330/212580983-bf947066-5f6b-4418-b2ca-4294fd1b7dc8.png">
 
