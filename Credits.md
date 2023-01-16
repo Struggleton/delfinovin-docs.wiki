@@ -16,6 +16,7 @@ Thanks go out to these wonderful individuals for supporting the project:
 * The [Dolphin team](https://github.com/dolphin-emu) for advice on fixing Nyko adapters
 * [Narr the Reg](https://github.com/german77) for advice on gathering stick centers and help fixing input recording
 * The [MaterialDesignInXAML](https://github.com/MaterialDesignInXAML) team behind Material Design in XAML toolkit for providing a great framework for UI design
+* [Adrian "Federerer" Gaś](https://github.com/Federerer) for the Notification.Wpf library
 * [OpenClipArt](http://www.openclipart.org/) for providing the base vector for the design behind the GamecubeDialog
 * [Zacksly](https://twitter.com/_Zacksly/) for creating the button icons used in the application
 * The [Octokit](https://github.com/octokit) team for providing a great library for interacting with Github
