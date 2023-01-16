@@ -1,4 +1,4 @@
-<img align="right" width="500" src="https://user-images.githubusercontent.com/17230330/212588570-21dd8cb9-61db-470f-975a-46a79d0e502a.png">
+<img align="right" height="500" src="https://user-images.githubusercontent.com/17230330/212588570-21dd8cb9-61db-470f-975a-46a79d0e502a.png">
 
 ## Application Settings
 Delfinovin has settings that can be set to change how Delfinovin operates. **Navigate to the settings by clicking on the "Settings" tab from the navigation bar.**
